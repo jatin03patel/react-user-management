@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# React User Authentication App
 
-# Run and deploy your AI Studio app
+This is a simple React application where users can register, log in, and update their profile details.  
+User data is stored locally using `localStorage` (no backend required).
 
-This contains everything you need to run your app locally.
+## ✅ Features
+- User Registration
+- User Login Authentication
+- View Account Info
+- Edit & Update Account Info
+- Data stored in localStorage
+- Basic UI using Bootstrap
 
-View your app in AI Studio: https://ai.studio/apps/drive/14jOvyARwG3W15tg6PHLkJl8u5mI_cmxk
+## 🚀 Technologies Used
+- React (v16+)
+- React Router
+- TypeScript
+- Bootstrap
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ▶️ How to Run the Project
+1. Clone the repository:
