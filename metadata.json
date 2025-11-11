@@ -1,0 +1,5 @@
+{
+  "name": "React User Authentication",
+  "description": "A simple React application for user registration, login, and account management using localStorage for data persistence and Tailwind CSS for styling.",
+  "requestFramePermissions": []
+}
